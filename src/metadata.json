@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Id": "kcm_fido_keys",
+        "Name": "FIDO2 Security Keys",
+        "Description": "View FIDO2, U2F and WebAuthn security keys (YubiKey, Nitrokey, OnlyKey, …): device info and capabilities",
+        "Icon": "drive-removable-media-usb-pendrive",
+        "Category": "Hardware",
+        "License": "GPL-3.0-or-later",
+        "Version": "0.1.0"
+    },
+    "X-KDE-System-Settings-Parent-Category": "hardware",
+    "X-KDE-Keywords": "fido,fido2,u2f,webauthn,ctap,security key,yubikey,nitrokey,onlykey,passkey,authenticator"
+}
